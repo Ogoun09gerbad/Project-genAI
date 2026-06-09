@@ -1,0 +1,36 @@
+# Core ML / NLP
+groq>=0.3.0
+torch>=2.1.0
+sentence-transformers>=2.7.0
+transformers>=4.40.0
+accelerate>=0.29.0
+
+# Vector store
+chromadb>=0.5.0
+
+# PDF ingestion
+pypdf>=4.2.0
+
+# Chunking
+langchain-text-splitters>=0.2.0
+
+# Data & evaluation
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+
+# Streamlit app
+streamlit>=1.35.0
+
+# Jupyter / notebooks
+jupytext>=1.16.0
+ipywidgets>=8.1.0
+
+# arXiv downloader
+requests>=2.31.0
+
+# Optional: reranker (cross-encoder)
+# Already covered by sentence-transformers above
+
+# Optional: RAGAS evaluation
+# ragas>=0.1.0
